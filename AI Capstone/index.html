@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI University Timetable System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>AI University Timetable Scheduling System</h1>
+    <p>Genetic Algorithm | Simulated Annealing</p>
+</header>
+
+<nav>
+    <button onclick="showPage('dashboard')">Dashboard</button>
+    <button onclick="showPage('manage')">Manage Data</button>
+    <button onclick="showPage('timetable')">Timetable</button>
+</nav>
+
+<main>
+    <section id="dashboard" class="page">
+        <h2>Dashboard</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Module 1</h3>
+                <p>AI-Based Timetable Generation</p>
+            </div>
+            <div class="card">
+                <h3>Module 2</h3>
+                <p>Timetable Optimization</p>
+            </div>
+            <div class="card">
+                <h3>Module 3</h3>
+                <p>Evaluation and Visualization</p>
+            </div>
+        </div>
+        <button onclick="generateTimetable()">Generate Timetable</button>
+        <button onclick="optimizeTimetable()">Optimize Timetable</button>
+        <p id="status"></p>
+    </section>
+
+    <section id="manage" class="page hidden">
+        <h2>Manage Subjects</h2>
+        <input id="subject" placeholder="Subject name">
+        <input id="faculty" placeholder="Faculty name">
+        <input id="batch" placeholder="Batch name">
+        <button onclick="addSubject()">Add Subject</button>
+        <ul id="subjectList"></ul>
+    </section>
+
+    <section id="timetable" class="page hidden">
+        <h2>Generated Timetable</h2>
+        <button onclick="loadTimetable()">Refresh Timetable</button>
+        <div id="tableArea"></div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedulix - AI Timetable System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Schedulix</h1>
+    <p>AI-Based University Timetable Scheduling and Optimization System</p>
+</header>
+
+<nav>
+    <button onclick="showPage('dashboard')">Dashboard</button>
+    <button onclick="showPage('academic')">Academic Data</button>
+    <button onclick="showPage('module1')">Module 1 - Search</button>
+    <button onclick="showPage('module2')">Module 2 - CSP</button>
+    <button onclick="showPage('module3')">Module 3 - Optimization</button>
+    <button onclick="showPage('timetable')">Timetable</button>
+</nav>
+
+<main>
+    <section id="dashboard" class="page">
+        <h2>Dashboard</h2>
+        <div class="cards">
+            <div class="card">Faculty <h2 id="facultyCount">0</h2></div>
+            <div class="card">Subjects <h2 id="subjectCount">0</h2></div>
+            <div class="card">Rooms <h2 id="roomCount">0</h2></div>
+            <div class="card">Batches <h2 id="batchCount">0</h2></div>
+        </div>
+        <h3>System Modules</h3>
+        <p>1. Intelligent Scheduling Agent and Search Planning</p>
+        <p>2. Knowledge Representation and Constraint-Based Scheduling</p>
+        <p>3. Genetic Algorithm and Simulated Annealing Optimization</p>
+    </section>
+
+    <section id="academic" class="page hidden">
+        <h2>Academic Data Management</h2>
+
+        <div class="form-card">
+            <h3>Add Faculty</h3>
+            <input id="facultyName" placeholder="Faculty name">
+            <input id="facultyEmail" placeholder="Faculty email">
+            <button onclick="addFaculty()">Add Faculty</button>
+        </div>
+
+        <div class="form-card">
+            <h3>Add Subject</h3>
+            <input id="subjectCode" placeholder="Subject code">
+            <input id="subjectName" placeholder="Subject name">
+            <button onclick="addSubject()">Add Subject</button>
+        </div>
+
+        <div class="form-card">
+            <h3>Add Room</h3>
+            <input id="roomName" placeholder="Room name">
+            <input id="roomCapacity" type="number" placeholder="Room capacity">
+            <button onclick="addRoom()">Add Room</button>
+        </div>
+
+        <div class="form-card">
+            <h3>Add Student Batch</h3>
+            <input id="batchName" placeholder="Batch name">
+            <input id="batchStudents" type="number" placeholder="Number of students">
+            <button onclick="addBatch()">Add Batch</button>
+        </div>
+
+        <p id="message"></p>
+    </section>
+
+    <section id="module1" class="page hidden">
+        <h2>Module 1: Intelligent Scheduling Agent and Search Planning</h2>
+        <p>Compare A* Search and Greedy Best-First Search.</p>
+        <button onclick="runSearch()">Run Search Algorithms</button>
+        <div id="searchResult"></div>
+    </section>
+
+    <section id="module2" class="page hidden">
+        <h2>Module 2: Knowledge Representation and CSP</h2>
+        <p>Validate faculty, room, batch and time-slot constraints.</p>
+        <button onclick="validateCSP()">Validate Constraints</button>
+        <div id="cspResult"></div>
+    </section>
+
+    <section id="module3" class="page hidden">
+        <h2>Module 3: Timetable Optimization</h2>
+        <button onclick="generateGA()">Generate using Genetic Algorithm</button>
+        <button onclick="optimizeSA()">Optimize using Simulated Annealing</button>
+        <div id="optimizationResult"></div>
+    </section>
+
+    <section id="timetable" class="page hidden">
+        <h2>Generated Timetable</h2>
+        <button onclick="loadTimetable()">Load Timetable</button>
+        <div id="timetableResult"></div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+</html>
